@@ -44,7 +44,7 @@ Think of it as a **daily weather report for a pandemic**: each query is one inst
 ## 5. Repository Structure
 
 ```text
-covid19_analysis_sql2/
+covid19-sql-server-analysis/
 ├── COVID19_PortfolioProject   # all SQL queries (T-SQL), commented by purpose
 └── LICENSE
 ```
